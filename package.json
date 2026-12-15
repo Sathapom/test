@@ -1,0 +1,14 @@
+{
+  "name": "cpd-demo",
+  "version": "24.0.0",
+  "private": true,
+  "description": "ระบบการศึกษาต่อเนื่อง สภาวิชาชีพสังคมสงเคราะห์",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/api.test.mjs tests/store.test.mjs tests/roles.test.mjs tests/rules.test.mjs tests/transport.test.mjs tests/approvedDb.test.mjs tests/prod-build.test.mjs tests/member-import.test.mjs tests/public.test.mjs",
+    "build:prod": "node build.mjs --prod"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3"
+  }
+}
